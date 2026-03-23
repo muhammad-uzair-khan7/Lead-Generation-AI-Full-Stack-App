@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langgraph
+langchain-huggingface
+huggingface
+langchain-classic
+langchain-community
+chromadb
+sentence-transformers
+vapi_server_sdk
+pyairtable
