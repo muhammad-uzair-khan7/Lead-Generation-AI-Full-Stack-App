@@ -4,7 +4,7 @@ from livekit import rtc
 from livekit.agents import (
     Agent,
     AgentServer,
-    AgentSession,
+AgentSession,
     AudioConfig,
     BackgroundAudioPlayer,
     BuiltinAudioClip,
@@ -22,7 +22,7 @@ from livekit.plugins.turn_detector.multilingual import MultilingualModel
 
 logger = logging.getLogger("agent-Blake-22be")
 
-load_dotenv(".env.local")
+load_dotenv(".env")
 
 
 class DefaultAgent(Agent):

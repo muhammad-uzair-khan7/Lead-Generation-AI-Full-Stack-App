@@ -111,7 +111,4 @@ def ScheduleBooking(data: ScheduleBooking):
     except ValueError as ve:
         raise HTTPException(status_code=502, detail=f"Airtable error: {str(ve)}")
 
-#VAPI Backend
-
-
 
